@@ -11,9 +11,11 @@ B.Eng. in Software Engineering (UQAM, 2019–2022). Internships at CGI
 ### Selected projects
 | Project | Stack | Summary |
 |---|---|---|
-| [vsc-instance](https://github.com/AlexandreBillereau/vsc-instance) | Electron, React, TypeScript | Isolated VS Code / Cursor instances per project |
+| [vsc-instance](https://github.com/AlexandreBillereau/vsc-instance) | Electron, React, TypeScript | Isolated VS Code / Cursor instances per project · Jest tests, CI on 3 OSes |
 | [ChunkBox](https://github.com/AlexandreBillereau/ChunkBox) | Rust, Tauri, React | Spaced-repetition study app |
-| [GdxGame](https://github.com/AlexandreBillereau/GdxGame) | Java, libGDX | 2D game: OOP and animation |
+| [OrphStack-Query](https://github.com/AlexandreBillereau/OrphStack-Query) | PHP 8.4, WordPress, PHPUnit | Cached, tested HTTP queries for WordPress |
+| [SpendTracker](https://github.com/AlexandreBillereau/SpendTrackerRemix) | Remix, Prisma, MongoDB | Expense tracker with auth and charts ([live demo](https://spend-tracker-remix.vercel.app/)) |
+| [GdxGame](https://github.com/AlexandreBillereau/GdxGame) | Java, libGDX | 2D deck-building card game |
 
 ### Stack
 TypeScript · React · Node.js · PHP / Laravel · MySQL · Stripe · Docker · GitHub Actions
